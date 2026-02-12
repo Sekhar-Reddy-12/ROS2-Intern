@@ -1,0 +1,10 @@
+Guru Sekhar Reddy Marthala
+
+System configuration
+
+	RAM: 8 GB
+	CPU: AMD Ryzen 3
+	Graphics : AMD® Radeon vega 3 graphics
+	Installation Type: Clean Ubuntu Installation
+	Ubuntu Version: 22.04 LTS
+	ROS Distribution: Humble
